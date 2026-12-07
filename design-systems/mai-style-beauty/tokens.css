@@ -1,0 +1,64 @@
+/* design-systems/mai-style-beauty/tokens.css
+ * Structured token bindings for Mai Style Beauty.
+ * Warm cream and champagne surfaces, espresso ink, wine-burgundy action color,
+ * antique-gold detailing, and engraved serif display type.
+ */
+
+:root {
+  --bg: #f7efe3;
+  --surface: #fffaf2;
+  --surface-warm: #f0e2c8;
+  --fg: #1c1512;
+  --fg-2: #4a3a30;
+  --muted: #6f5d50;
+  --meta: #7d5c1c;
+  --border: #e2cfa9;
+  --border-soft: #efe3cc;
+  --accent: #7a1f2b;
+  --accent-on: #fffaf2;
+  --accent-hover: color-mix(in oklab, var(--accent), black 10%);
+  --accent-active: color-mix(in oklab, var(--accent), black 18%);
+  --success: #4c7a4f;
+  --warn: #b87a24;
+  --danger: #a4302f;
+  --font-display: "Cinzel", "Trajan Pro", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Jost", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 17px;
+  --text-lg: 20px;
+  --text-xl: 28px;
+  --text-2xl: 40px;
+  --text-3xl: 56px;
+  --text-4xl: 76px;
+  --leading-body: 1.65;
+  --leading-tight: 1.08;
+  --tracking-display: 0.04em;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --section-y-desktop: 120px;
+  --section-y-tablet: 84px;
+  --section-y-phone: 60px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 28px;
+  --radius-pill: 9999px;
+  --elev-flat: none;
+  --elev-ring: 0 0 0 1px var(--border);
+  --elev-raised: 0 22px 56px rgba(28, 21, 18, 0.12);
+  --focus-ring: 0 0 0 4px rgba(122, 31, 43, 0.22);
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --ease-standard: cubic-bezier(0.23, 1, 0.32, 1);
+  --container-max: 1160px;
+  --container-gutter-desktop: 40px;
+  --container-gutter-tablet: 24px;
+  --container-gutter-phone: 18px;
+}

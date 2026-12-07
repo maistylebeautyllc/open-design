@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "mai-style-beauty",
+  "name": "Mai Style Beauty",
+  "category": "Beauty & Wellness",
+  "description": "Brand system for Mai Style Beauty LLC and MaiRenew Consulting: cream and champagne surfaces, wine-burgundy actions, antique-gold detailing, and engraved serif display type for a hair, beauty, and wellness studio.",
+  "source": {
+    "type": "bundled",
+    "origin": "Authored by Mai Style Beauty LLC from its brand logo artwork"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "components": "components.html"
+  },
+  "usage": "USAGE.md",
+  "componentsManifest": "components.manifest.json",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color",
+      "accessibility-baseline"
+    ],
+    "exemptions": []
+  },
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      { "path": "preview/colors.html", "role": "colors", "title": "Colors" },
+      { "path": "preview/typography.html", "role": "typography", "title": "Typography" },
+      { "path": "preview/spacing.html", "role": "spacing", "title": "Spacing" }
+    ]
+  }
+}
