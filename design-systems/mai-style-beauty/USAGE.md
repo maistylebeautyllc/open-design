@@ -8,7 +8,8 @@ Package guide for OpenDesign agents producing work for Mai Style Beauty LLC and 
 2. Read `DESIGN.md` for brand essence, palette roles, typography voices, voice and copy, and anti-patterns.
 3. Paste `tokens.css` into the first artifact `<style>` block before writing component CSS.
 4. Use `components.manifest.json` for the compact component inventory; open `components.html` when exact selectors or states matter.
-5. Inspect `preview/` pages when a visual sanity check is useful.
+5. Use `assets/logo.jpg` for the official logo; follow the Logo rules in `DESIGN.md`.
+6. Inspect `preview/` pages when a visual sanity check is useful.
 
 ## Design Highlights
 

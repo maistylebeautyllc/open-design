@@ -9,9 +9,9 @@
     "title": "Mai Style Beauty - reference components",
     "description": "Reference fixture for design-systems/mai-style-beauty: cream and champagne surfaces, wine-burgundy actions, antique-gold detailing, and engraved serif display type.",
     "styleBlockCount": 1,
-    "selectorCount": 58,
-    "classCount": 27,
-    "elementCount": 28
+    "selectorCount": 59,
+    "classCount": 28,
+    "elementCount": 29
   },
   "tokens": {
     "declared": [
@@ -156,6 +156,7 @@
     ".hero",
     ".hint",
     ".lead",
+    ".logo",
     ".notice",
     ".notice.success",
     ".notice.warn",
@@ -210,6 +211,7 @@
     "hint",
     "icon",
     "lead",
+    "logo",
     "notice",
     "page",
     "panel",
@@ -240,6 +242,7 @@
     "h3",
     "head",
     "html",
+    "img",
     "input",
     "label",
     "main",
@@ -276,16 +279,11 @@
         "button"
       ],
       "tokenReferences": [
-        "--accent",
-        "--accent-active",
-        "--accent-on",
-        "--ease-standard",
-        "--font-body",
-        "--motion-base",
-        "--motion-fast",
-        "--radius-pill",
-        "--space-6",
-        "--text-sm"
+        "--accent-hover",
+        "--border",
+        "--fg",
+        "--focus-ring",
+        "--surface"
       ]
     },
     {
@@ -310,13 +308,10 @@
         "select"
       ],
       "tokenReferences": [
-        "--border",
-        "--fg",
-        "--radius-md",
-        "--space-2",
-        "--space-4",
-        "--space-5",
-        "--surface"
+        "--accent",
+        "--fg-2",
+        "--focus-ring",
+        "--text-xs"
       ]
     },
     {
@@ -330,7 +325,13 @@
         "panel"
       ],
       "elements": [],
-      "tokenReferences": []
+      "tokenReferences": [
+        "--border",
+        "--elev-ring",
+        "--radius-lg",
+        "--space-8",
+        "--surface"
+      ]
     },
     {
       "id": "badges",
@@ -345,8 +346,10 @@
       ],
       "elements": [],
       "tokenReferences": [
-        "--accent",
-        "--radius-pill"
+        "--font-body",
+        "--meta",
+        "--space-2",
+        "--text-xs"
       ]
     },
     {
@@ -380,7 +383,11 @@
         "icon"
       ],
       "elements": [],
-      "tokenReferences": []
+      "tokenReferences": [
+        "--meta",
+        "--radius-pill",
+        "--space-4"
+      ]
     },
     {
       "id": "typography",
@@ -434,7 +441,7 @@
   ],
   "literals": {
     "colorExpressions": 0,
-    "pixelValues": 24,
+    "pixelValues": 26,
     "hardcodedFontFamilies": 4
   }
 }

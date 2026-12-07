@@ -12,6 +12,16 @@ Mai Style Beauty is a hair and beauty specialist studio; MaiRenew™ Consulting 
 - **Mission line:** "Beauty. Confidence. Wellness. Purpose. Every experience. One mission."
 - **Audience:** women seeking hair services, makeup artistry, skincare solutions, and wellness & care, and women seeking personal renewal through MaiRenew coaching.
 
+## Logo
+
+The master logo is `assets/logo.jpg` (640×640, circular lockup on cream). It combines the painted portraits, the "MAI STYLE BEAUTY LLC" wordmark, the "Hair & Beauty Specialist" line, the four service icons, and the MaiRenew™ Consulting "Return To YOU." tagline inside a gold-foil ring.
+
+- Use the full circular logo for profile images, social avatars, hero badges, and print.
+- Show it on cream (`--bg`) or ivory (`--surface`) only; never on burgundy, photos, or dark backgrounds.
+- Keep clear space of at least 10% of its diameter on every side; do not crop the gold ring.
+- Minimum display size 160px wide; below that, set the wordmark "MAI STYLE BEAUTY" in `--font-display` instead.
+- Do not recolor, stretch, rotate, add shadows to, or redraw the logo.
+
 ## 2. Color
 
 The palette comes straight from the logo: cream paper, champagne glow, espresso ink, wine-red hair highlights, and gold-foil linework.

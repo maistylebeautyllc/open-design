@@ -15,6 +15,7 @@
   },
   "usage": "USAGE.md",
   "componentsManifest": "components.manifest.json",
+  "assetsDir": "assets",
   "craft": {
     "applies": [],
     "suggested": [
@@ -26,9 +27,21 @@
   "preview": {
     "dir": "preview",
     "pages": [
-      { "path": "preview/colors.html", "role": "colors", "title": "Colors" },
-      { "path": "preview/typography.html", "role": "typography", "title": "Typography" },
-      { "path": "preview/spacing.html", "role": "spacing", "title": "Spacing" }
+      {
+        "path": "preview/colors.html",
+        "role": "colors",
+        "title": "Colors"
+      },
+      {
+        "path": "preview/typography.html",
+        "role": "typography",
+        "title": "Typography"
+      },
+      {
+        "path": "preview/spacing.html",
+        "role": "spacing",
+        "title": "Spacing"
+      }
     ]
   }
 }
